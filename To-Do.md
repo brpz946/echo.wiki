@@ -1,6 +1,6 @@
 ### To Do List
 
-- [ ]  support bi-directional RNNs
+- [x]  support bi-directional RNNs
 - [ ]  support pre-trained word vectors 
 - [ ]  allow scoring a trained model with BLEU
 - [ ]  replace greedy prediction with beam search
