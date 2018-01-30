@@ -7,3 +7,4 @@
 - [x]  profile code (done for cpu)
 - [ ]  run on English/ Simple English data
 - [ ]  implement https://arxiv.org/pdf/1409.0473.pdf
+- [ ]  hygienic refactoring
