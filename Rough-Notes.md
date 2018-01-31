@@ -2,7 +2,7 @@
 
 **Parallelization**
 * Easiest way to do parallelization is probably with the the [DataParallel](http://pytorch.org/docs/master/_modules/torch/nn/parallel/data_parallel.html#DataParallel) and [DistributedDataParallel](http://pytorch.org/docs/master/_modules/torch/nn/parallel/distributed.html#DistributedDataParallel) modules, but this would require a rewrite of the code, since these modules chunk Variables along a designated dimension, but simply shallow copy objects.
-*  The rewrite would involve changing the forward methods of the RNNs so that instead of accepting a SupervisedTranslationBatch object, they accept two sequences variables, two length variables, and a permutation variable.
+*  The rewrite would involve changing the forward methods of the RNNs so that instead of accepting a SupervisedTranslationBatch object, they accept two sequence variables, two length variables, and a permutation variable.
 * Then, when running on N gpus, we could pass to the DataParallel Module 5 variables: 
 * * Two sequence variables, each consisting of N sequences batches, stacked.  
    * two length variables, each consisting of N original length variables, stacked
