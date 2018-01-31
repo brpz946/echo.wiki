@@ -9,3 +9,4 @@
 - [ ]  implement https://arxiv.org/pdf/1409.0473.pdf
 - [ ]  hygienic refactoring
 - [ ]  implement baselines for supervised and unsupervised tasks
+- [ ]  improve tokenization
