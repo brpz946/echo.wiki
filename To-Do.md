@@ -1,7 +1,7 @@
 ### To Do List
 
 - [x]  support bi-directional RNNs
-- [ ]  support pre-trained word vectors 
+- [x]  support pre-trained word vectors 
 - [ ]  allow scoring a trained model with BLEU
 - [ ]  replace greedy prediction with beam search
 - [x]  profile code (done for cpu)
