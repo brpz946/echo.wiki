@@ -9,4 +9,6 @@
    * a permutation variable, consisting of N permutations, stacked
 * The DataParallel Module would then proceed to chunk these variables, distributing an appropriate batch to each of the N gpus. 
 
-An alternative approach would be to use the torch.distributed package to write our own code, so that we can directly distribute batch objects.  This would be cleaner, but might be more work.
+* An alternative approach would be to use the torch.distributed package to write our own code, so that we can directly distribute batch objects.  This would be cleaner, but might be more work.
+
+* Another possibility: write a wrapper that takes input in Variable input form and passes it to the wrapped module Supervised Translation Batch form.  This would confine all the mess to one place.
