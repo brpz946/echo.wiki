@@ -4,7 +4,7 @@
 - [x]  support pre-trained word vectors 
 - [x]  profile code (done for cpu)
 - [ ]  allow scoring a trained model with BLEU
-- [ ]  replace greedy prediction with beam search
+- [ ]  replace greedy prediction with beam search + create a common interface for prediction
 - [ ]  line profiling
 - [ ]  run on English/ Simple English data
 - [ ]  implement https://arxiv.org/pdf/1409.0473.pdf
