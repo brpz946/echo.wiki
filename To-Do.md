@@ -7,6 +7,9 @@
 - [x]  replace greedy prediction with beam search + create a common interface for prediction (still need to do batched version)
 - [x]  implement https://arxiv.org/pdf/1409.0473.pdf
 - [x]  allow scoring a trained model with BLEU
+- [ ]  write batched version of beam search
+- [ ]  write a script that uses a trained model to translate phrases from the command line or a file
+- [ ]  implement multi-gpu training
 - [ ]  implement plotting the training process
 - [ ]  line profiling
 - [ ]  run on English/ Simple English data
