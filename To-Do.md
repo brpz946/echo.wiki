@@ -10,6 +10,8 @@
 - [ ]  implement plotting the training process
 - [ ]  line profiling
 - [ ]  run on English/ Simple English data
+- [ ]  implement https://arxiv.org/abs/1711.00043
+- [ ]  implement https://arxiv.org/abs/1511.06709
 - [ ]  hygienic refactoring
 - [ ]  implement baselines for supervised and unsupervised tasks
 - [ ]  improve tokenization
